@@ -1,0 +1,23 @@
+interface:
+  display_name: vLLM-Ascend PR Review
+  short_description: Review, explain, and route vLLM-Ascend PRs
+  default_prompt: Use $vllm-ascend-pr-maintainer-router to review or explain this
+    PR, summarize its fix and impact, fill the PR review table, or find the right
+    maintainers.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+dependencies:
+  tools:
+  - type: mcp
+    value: github
+    description: Read PR ownership and history, then request reviewers or assign an
+      owner when explicitly asked.
+    transport: streamable_http
+    url: https://api.githubcopilot.com/mcp/
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
