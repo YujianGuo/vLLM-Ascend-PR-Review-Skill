@@ -1,9 +1,9 @@
 interface:
   display_name: vLLM-Ascend PR Review
-  short_description: Review, explain, and route vLLM-Ascend PRs
-  default_prompt: Use $vllm-ascend-pr-maintainer-router to review or explain this
-    PR, summarize its fix and impact, fill the PR review table, or find the right
-    maintainers.
+  short_description: Review, explain, and route vLLM-Ascend PRs with current rules
+  default_prompt: Use $vllm-ascend-pr-maintainer-router to review this PR against
+    the target branch's current rules, continue earlier findings, explain the code,
+    and summarize its impact.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 dependencies:
